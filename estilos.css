@@ -16,9 +16,10 @@ body.con1 {
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black;
-	text-align: center;
+	text-align: justify;
 	}
 body.I1 {
+		text-align: justify;
 		font-family: serif;
 		text-align: center;
 		color: rgb(0, 140, 209);
@@ -27,9 +28,12 @@ body.I1 {
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black;
+		font-size: 24px;
 		}
 body.I12 {
-background: rgb(50, 0, 89);
+	text-align: justify;
+	font-size: 22px;
+	background: rgb(50, 0, 89);
 		font-family: serif;
 		text-align: center;
 		color: rgb(32, 186, 192);
@@ -63,6 +67,8 @@ background: rgb(50, 0, 89);
 	text-shadow: 2px 1px black;
 }
 body.B1 {
+	text-align: justify;
+	font-size: 23px;
 	background: #00D4AD;
 	margin: 0;
 	padding: 0;
@@ -97,6 +103,7 @@ p.imp {
 	text-align: center;
 }
 .sub {
+	text-align: justify;
 	font-weight: bold;
 	font-size: 25px;
 	color: #00690281;
@@ -129,9 +136,12 @@ hr.L1 {
 	background-color: rgb(221, 0, 188);
 }
 table.TAB1 {
+	text-align: justify;
+	font-size: 22px;
 	background: rgb(255, 255, 255);
 }
 table.TAB2 {
+	text-align: justify;
 	background: rgb(157, 0, 0);
 	position: absolute;
 	top: 50%;
@@ -209,6 +219,7 @@ body.B3 {
 
 }
 body.con2 {
+	text-align: justify;
 	background: linear-gradient(rgb(4, 0, 255), rgb(174, 0, 255));
 	height: 100vh;
 	margin: 0;
@@ -232,7 +243,7 @@ body.Biblio {
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black;
-	text-align: center;
+	text-align: justify;
 	}
 .TABLA1 {
 	background: #000000;
@@ -245,4 +256,7 @@ img.cetis {
 .TI2 {
 	border-color: #000000;
 	background-color: rgb(255, 255, 255);
+}
+.nada {
+	font-size: 22px;
 }
