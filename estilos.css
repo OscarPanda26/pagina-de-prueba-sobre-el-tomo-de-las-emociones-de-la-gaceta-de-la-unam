@@ -1,8 +1,17 @@
-body.D1 {
-	font-size: 21px;
-	text-align: justify;
+.not {
+font-weight: bold;
 }
+body.D1 {
+	font-size: 20px;
+	text-align: justify;
+	color: #220045;
 
+}
+.HD1 {
+	text-align: justify;
+	color: #0023D4;
+	font-size: 31px;
+}
 .pri1 {
 	background: rgba(255, 0, 187, 0.242)
 }
@@ -11,10 +20,15 @@ b.res {
 	color: #000000;
 	}
 body.con1 {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
 	background: linear-gradient(red, pink);
 	height: 100vh;
 	margin: 0;
-	padding: 0;
+	padding: 80px;
 	color: #00f7ff;
 	text-shadow: 
 		-0.5px -0.5px 0 black,
@@ -24,9 +38,10 @@ body.con1 {
 	text-align: center;
 	}
 body.I1 {
+		background: #F5E5FF;
 		font-family: serif;
 		text-align: center;
-		color: rgb(0, 140, 209);
+		color: rgb(0, 65, 98);
 		text-shadow: 
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
@@ -34,15 +49,16 @@ body.I1 {
 		-0.5px -0.5px 0 black;
 		}
 body.I12 {
-background: rgb(50, 0, 89);
+background: #D1D1FF;
 		font-family: serif;
 		text-align: center;
-		color: rgb(32, 186, 192);
+		color: rgb(0, 72, 75);
 		text-shadow: 
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black;
+		text-align: justify;
 		}
 .T1 {
 	font-family:Verdana, Geneva, Tahoma, sans-serif ;
@@ -56,7 +72,7 @@ background: rgb(50, 0, 89);
 	text-shadow: 2px 1px black;
 	}
 .T3 {
-	color: #cf5300;
+	color: #0023D4;
 	font-family: Verdana, Geneva, Tahoma ;
 	font-weight: bold;
 	text-shadow: 2px 1px black;
@@ -68,10 +84,11 @@ background: rgb(50, 0, 89);
 	text-shadow: 2px 1px black;
 }
 body.B1 {
-	background: #00D4AD;
+	text-align: justify;
+	background: #e3fffa;
 	margin: 0;
 	padding: 0;
-	color: #7800d4;
+	color: #430077;
 	text-shadow: 
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
@@ -79,10 +96,11 @@ body.B1 {
 		-0.5px -0.5px 0 black;
 }
 body.B2 {
-	background: #650083;
+	text-align: justify;
+	background: #d9dbff;
 	margin: 0;
 	padding: 0;
-	color: #b9c600;
+	color: #3b008f;
 	text-shadow: 
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
@@ -98,24 +116,24 @@ p.imp {
 .subC2 {
 	font-weight: bold;
 	font-size: 25px;
-	color: #008C02;
+	color: #0023D4;
 	text-align: center;
 }
 .sub {
 	font-weight: bold;
 	font-size: 25px;
-	color: #00690281;
+	color: #0023D4;
 	text-align: center;
 }
 .sub2 {
 	font-weight: bold;
 	font-size: 23px;
-	color: #f1ff71;
+	color: #0023D4;
 }
 .subC2P {
 	font-weight: bold;
 	font-size: 20px;
-	color: #0092a5;
+	color: #0023D4;
 }
 body {
 	text-align: justify;
@@ -125,7 +143,7 @@ hr {
 	width: 100%;
 	border-color:  #2D29FF;
 	height: 5px;
-	background-color: rgb(209, 71, 255);
+	background-color: rgb(63, 0, 84);
 }
 hr.L1 {
 	width: 100%;
@@ -135,8 +153,13 @@ hr.L1 {
 }
 table.TAB1 {
 	background: rgb(255, 255, 255);
+	text-align: justify;
 }
 table.TAB2 {
+	border-collapse: separate;
+	width: 95%;
+	max-width: 850px;
+	margin: auto;	
 	background: rgb(157, 0, 0);
 	position: absolute;
 	top: 50%;
@@ -144,6 +167,10 @@ table.TAB2 {
 	transform: translate(-50%, -50%);
 }
 table.TAB3 {
+	border-collapse: separate;
+	width: 75%;
+	max-width: 850px;
+	margin: auto;
 	background: rgb(0, 0, 0);
 	position: absolute;
 	top: 50%;
@@ -153,6 +180,10 @@ table.TAB3 {
 	font-size: 20px;
 }
 table.TAB4 {
+	border-collapse: separate;
+	width: 70%;
+	max-width: 850px;
+	margin: auto;
 	background: black;
 	position: absolute;
 	top: 50%;
@@ -164,19 +195,19 @@ table.TAB4 {
 .Boton1 {
 	width: 56%;
 	height: 45px;
-	background: #ff85f5;
+	background: #ffdcfc;
 	font-weight: bold; 
 }
 .Boton12 {
 	width: 56%;
 	height: 45px;
-	background: rgba(0, 255, 145, 0.752);
+	background: rgba(178, 255, 222, 0.752);
 	font-weight: bold; 
 }
 .boton2 {
 	width: 40%;
 	height: 25px;
-	background: #ff85f5; 
+	background: #ffc1fa; 
 }
 .boton3 {
 	width: 35%;
@@ -202,10 +233,11 @@ img.Img1:hover {
 	text-align: left;
 }
 body.B3 {
-	background: pink;
+	text-align: justify;
+	background: rgb(255, 255, 232);
 	margin: 0;
 	padding: 0;
-	color: rgb(87, 255, 129);
+	color: rgb(0, 107, 27);
 	text-shadow: 
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
@@ -214,23 +246,33 @@ body.B3 {
 
 }
 body.con2 {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
 	background: linear-gradient(rgb(4, 0, 255), rgb(174, 0, 255));
-	height: 100vh;
 	margin: 0;
-	padding: 0;
+	padding: 30px 15px;
+	background-attachment: fixed;
 	color: #00f7ff;
 	text-shadow: 
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black;
-	text-align: center;
+	text-align: justify;
 	}
 body.Biblio {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
 	background: linear-gradient(rgb(255, 158, 41), rgb(255, 1, 225));
 	height: 100vh;
 	margin: 0;
-	padding: 0;
+	padding: 30px 15px;
 	color: #00f7ff;
 	text-shadow: 
 		-0.5px -0.5px 0 black,
@@ -240,7 +282,7 @@ body.Biblio {
 	text-align: center;
 	}
 .TABLA1 {
-	background: #000000;
+	background: #fff5f5;
 }
 img.cetis {
 	width: 350px;
