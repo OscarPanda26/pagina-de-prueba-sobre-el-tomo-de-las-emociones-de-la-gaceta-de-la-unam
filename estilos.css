@@ -2,10 +2,10 @@
 font-weight: bold;
 }
 body.D1 {
+	margin: 90px;
 	font-size: 20px;
 	text-align: justify;
 	color: #220045;
-
 }
 .HD1 {
 	text-align: justify;
@@ -13,7 +13,8 @@ body.D1 {
 	font-size: 31px;
 }
 .pri1 {
-	background: rgba(255, 0, 187, 0.242)
+	text-align: justify;
+	background: rgb(240, 255, 244)
 }
 b.res {
 	background: #B50000;
@@ -29,7 +30,7 @@ body.con1 {
 	height: 100vh;
 	margin: 0;
 	padding: 80px;
-	color: #00f7ff;
+	color: #000000;
 	text-shadow: 
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
@@ -38,10 +39,12 @@ body.con1 {
 	text-align: center;
 	}
 body.I1 {
+		margin: 80px;
+		font-size: 18px;
 		background: #F5E5FF;
 		font-family: serif;
-		text-align: center;
-		color: rgb(0, 65, 98);
+		text-align: justify;
+		color: rgb(0, 0, 0);
 		text-shadow: 
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
@@ -85,10 +88,10 @@ background: #D1D1FF;
 }
 body.B1 {
 	text-align: justify;
-	background: #e3fffa;
-	margin: 0;
+	background: #E5F1EE;
+	margin: 40px;
 	padding: 0;
-	color: #430077;
+	color: #000000;
 	text-shadow: 
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
@@ -97,10 +100,10 @@ body.B1 {
 }
 body.B2 {
 	text-align: justify;
-	background: #d9dbff;
-	margin: 0;
+	background: #EBE7F3;
+	margin: 50px;
 	padding: 0;
-	color: #3b008f;
+	color: #000000;
 	text-shadow: 
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
@@ -136,6 +139,7 @@ p.imp {
 	color: #0023D4;
 }
 body {
+	margin: 90px;
 	text-align: justify;
 }
 hr {
@@ -160,7 +164,7 @@ table.TAB2 {
 	width: 95%;
 	max-width: 850px;
 	margin: auto;	
-	background: rgb(157, 0, 0);
+	background: rgb(255, 215, 215);
 	position: absolute;
 	top: 50%;
 	left: 50%;
@@ -171,12 +175,12 @@ table.TAB3 {
 	width: 75%;
 	max-width: 850px;
 	margin: auto;
-	background: rgb(0, 0, 0);
+	background: rgb(255, 244, 228);
 	position: absolute;
 	top: 50%;
 	left: 50%;
 	transform: translate(-50%, -50%);
-	color: coral;
+	color: rgb(0, 0, 0);
 	font-size: 20px;
 }
 table.TAB4 {
@@ -184,44 +188,55 @@ table.TAB4 {
 	width: 70%;
 	max-width: 850px;
 	margin: auto;
-	background: black;
+	background: rgb(228, 249, 255);
 	position: absolute;
 	top: 50%;
 	left: 50%;
 	transform: translate(-50%, -50%);
-	color: rgb(80, 255, 238);
+	color: rgb(0, 0, 0);
 	font-size: 20px;
 }
 .Boton1 {
+	cursor: pointer;
 	width: 56%;
 	height: 45px;
 	background: #ffdcfc;
 	font-weight: bold; 
 }
 .Boton12 {
+	cursor: pointer;
 	width: 56%;
 	height: 45px;
 	background: rgba(178, 255, 222, 0.752);
 	font-weight: bold; 
 }
 .boton2 {
+	cursor: pointer;
 	width: 40%;
 	height: 25px;
 	background: #ffc1fa; 
 }
 .boton3 {
+	cursor: pointer;
 	width: 35%;
 	height: 45px;
 	background: #ff85f5; 
 }
+.BlogB {
+	background: #fcf6ff;
+	cursor: pointer;
+	font-weight: bold;
+}
 img.Img1 {
-	
+	text-align: justify;
+	margin: 30px;
 	transition: transform 0.4s ease;
 }
 img.Img1:hover {
 	transform: scaleX(-1);
 }
 .bot3 {
+	cursor: pointer;
 	width: 100%;
 	height: 35px;
 	background: #ff00fb;
@@ -233,17 +248,17 @@ img.Img1:hover {
 	text-align: left;
 }
 body.B3 {
+	
 	text-align: justify;
-	background: rgb(255, 255, 232);
-	margin: 0;
+	background: #FFF3D4;
+	margin: 40px;
 	padding: 0;
-	color: rgb(0, 107, 27);
+	color: rgb(0, 0, 0);
 	text-shadow: 
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black,
 		-0.5px -0.5px 0 black;
-
 }
 body.con2 {
 	display: flex;
@@ -285,6 +300,7 @@ body.Biblio {
 	background: #fff5f5;
 }
 img.cetis {
+	text-align: justify;
 	width: 350px;
 	height: 350px;
 	border-color: #000000;
@@ -292,4 +308,60 @@ img.cetis {
 .TI2 {
 	border-color: #000000;
 	background-color: rgb(255, 255, 255);
+}
+.centro {
+	text-align: center;
+}
+.tz1 {
+	font-size: 20;
+}
+.BXD {
+	height: 8%;
+	width: 25%;
+	background: #ffffff;
+	font-weight: bold;
+	cursor: pointer;
+}
+.DB {
+	text-align: justify;
+}
+.DBT {
+	text-align: justify;
+}
+.DBTS {
+	text-align: center;
+}
+i.LD {
+	text-align: justify;
+	font-family: cursive;
+}
+.VY {
+	max-width: 100%;
+	height: 350;
+	width: 500;
+}
+video {
+	max-width: 100%;
+}
+.subD {
+	color: blue;
+	font-size: 40px;
+}
+table.TD {
+	font-size: 15px;
+	font-family: cursive;
+	text-align: justify;
+}
+.button {
+	cursor: pointer;
+}
+.BDD {
+	cursor: pointer;
+	text-align: center;
+	width: 35%;
+	height: 8%;
+	background: rgb(255, 237, 240);
+	font-family: cursive;
+	font-weight: bold;
+	font-size: 14px;
 }
